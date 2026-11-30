@@ -1,0 +1,47 @@
+# 🏏 Smart Cricket Decision Assistance System
+
+## About the Project
+A Python and computer vision based prototype for cricket video analysis.
+
+## Objectives
+- Analyze cricket videos.
+- Detect moving regions.
+- Identify possible cricket ball candidates.
+- Explore possible ball tracking.
+- Generate analysis reports.
+
+## Proposed Modules
+1. Boundary Contact Detection
+2. Bat-Ball Contact Analysis
+3. Smart Catch Verification
+
+## Technologies Used
+- Python
+- OpenCV
+- NumPy
+- Pandas
+- Gradio
+- Google Colab
+
+## Current Features
+- Cricket video upload
+- Motion detection
+- Experimental ball candidate detection
+- Experimental ball tracking
+- Video processing
+- CSV report generation
+- Interactive dashboard
+
+## Future Scope
+- Improve ball detection accuracy.
+- Develop boundary contact analysis.
+- Develop bat-ball contact analysis.
+- Develop catch verification.
+- Test using multiple cricket videos.
+
+## Project Status
+Experimental prototype under development.
+
+## Disclaimer
+This prototype does not provide verified umpiring decisions
+and does not replace official cricket decision systems.
